@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "revision": 3,
+  "publishedAt": "2026-12-07T10:30:00Z",
+  "games": [
+    {
+      "id": "inscryption",
+      "displayName": "Inscryption",
+      "supportedPlatforms": [
+        "windows"
+      ],
+      "detectionMethods": [
+        {
+          "type": "steam",
+          "appId": 1092790
+        },
+        {
+          "type": "manual"
+        }
+      ],
+      "launch": {
+        "mode": "steam",
+        "appId": 1092790,
+        "arguments": []
+      }
+    },
+    {
+      "id": "skul",
+      "displayName": "Skul: The Hero Slayer",
+      "supportedPlatforms": [
+        "windows"
+      ],
+      "detectionMethods": [
+        {
+          "type": "steam",
+          "appId": 1147560
+        },
+        {
+          "type": "manual"
+        }
+      ],
+      "launch": {
+        "mode": "steam",
+        "appId": 1147560,
+        "arguments": []
+      }
+    }
+  ],
+  "mods": [
+    {
+      "id": "cryostation-sample-mod",
+      "displayName": "Cryostation Sample Mod",
+      "description": "Harmless C5 test plugin for Inscryption and Skul. It writes one line to the BepInEx log when loaded and does nothing else. Compatibility remains unknown until the separately approved C7 game-copy workflow.",
+      "publisher": "Shyukidev",
+      "supportedGameIds": [
+        "inscryption",
+        "skul"
+      ],
+      "latestVersion": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-11-06T18:55:00Z",
+          "packageUrl": "https://shyukidev.github.io/cryostation-catalog/cryostation-sample-mod-1.0.0.umod",
+          "packageSha256": "532b545220e52e6ffb8e921882338dfc764c411c82daae14426427bc4be931a9",
+          "packageSizeBytes": 5038,
+          "changelog": "- Adds a harmless plugin that logs one line when BepInEx loads it.",
+          "compatibility": [
+            {
+              "gameId": "inscryption",
+              "status": "unknown",
+              "gameVersionConstraint": "*"
+            },
+            {
+              "gameId": "skul",
+              "status": "unknown",
+              "gameVersionConstraint": "*"
+            }
+          ],
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "id": "skul4playercoop",
+      "displayName": "Skul 4-Player Co-op",
+      "description": "Online co-op for Skul: The Hero Slayer for up to 4 players over Steam: per-skull progression, a multiplayer menu in the pause screen, per-player loot, trading, revives and host migration.\n\nPlaytest build. Every player needs this exact version and the same game build. Back up your Skul save before installing; a separate profile does not isolate the normal game save.\n\nIncludes a BepInEx preloader patcher, which Cryostation lists and asks you to confirm before installing. MIT License, Shyukidev; parts derived from OnlineCoopBeta (MIT, DuelManTeam).",
+      "publisher": "Shyukidev",
+      "supportedGameIds": [
+        "skul"
+      ],
+      "latestVersion": "0.2.0",
+      "releases": [
+        {
+          "version": "0.2.0",
+          "publishedAt": "2026-12-07T10:30:00Z",
+          "packageUrl": "https://shyukidev.github.io/cryostation-catalog/skul4playercoop-0.2.0.umod",
+          "packageSha256": "be8d3c00e763e1e27097a61588220a8d21f8f3d10cf783375be4b476f83ff22a",
+          "packageSizeBytes": 866812,
+          "changelog": "Skul4PlayerCoop 0.2.0 (playtest)\n\nNew skull trees: Skeleton-Sword, Alchemist and Mummy each get their own page with 16 nodes and an active skill (Battle Cry, Field Medic, Sarcophagus). Values are provisional. Every branch now needs only its first node, and portraits stay visible when the skull is not equipped.\n\nAdventurer encounters give +1 skill point to every carried skull family of each player.\n\nPrivate NPC conversations no longer make the party wait. Shared boss cutscenes still use a vote, now with a timeout, a host key and an end for orphaned waits.\n\nMummy gun state is synchronised and the player roster moved to the top left.\n\nOptional host settings, both off by default: team combos (Shatter: an enemy frozen by one player bursts when another player hits it) and a shared shop (host stock, shared rerolls with a veto window, personal purchases and gold).\n\nClearer join-failure messages and fixes for the errors seen in 0.1.6 logs.\n\nProtocol 24: incompatible with 0.1.6. Every player needs this exact version. Saves from 0.1.6 are migrated and keep their purchases. Back up your save before installing.",
+          "compatibility": [
+            {
+              "gameId": "skul",
+              "status": "unknown",
+              "gameVersionConstraint": "*"
+            }
+          ],
+          "dependencies": []
+        }
+      ]
+    }
+  ]
+}
